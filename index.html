@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Ranjita Pattanashetti — Computer Science Student & Software Builder based in Haveri, India." />
+  <title>RANJITA PATTANASHETTI — Computer Science Student &amp; Software Builder</title>
+
+  <!-- Google Fonts: Anton (Display), Inter (Body), JetBrains Mono (Code/Labels) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Ranjita Pattanashetti Home">
+        <span class="brand-badge" aria-hidden="true">R</span>
+        <span class="brand-name">RANJITA PATTANASHETTI</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#timeline" class="nav-link">Timeline</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero Section -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            OPEN TO INTERNSHIPS &amp; FREELANCE · Haveri, INDIA
+          </div>
+
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-title">
+            RANJITA N <span class="accent">PATTANASHETTI.</span>
+          </h1>
+          <p class="hero-subtitle">COMPUTER SCIENCE STUDENT &amp; SOFTWARE BUILDER</p>
+
+          <p class="hero-bio">
+            Building fast, intuitive web apps and clean digital systems. Combining strong foundations in C, C++, and Python with thoughtful UI/UX craft to turn everyday college and workflow bottlenecks into organized, dependable software.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-primary">VIEW WORK</a>
+            <a href="#contact" class="btn btn-secondary">LET'S TALK</a>
+          </div>
+        </div>
+
+        <div class="hero-portrait-wrap reveal">
+          <div class="portrait-frame">
+            <div class="portrait-glow" aria-hidden="true"></div>
+            <img
+              src="IMG-20261204-WA0008 (2) (1).png"
+              alt="Monochrome studio portrait of Ranjita N Pattanashetti"
+              class="portrait-img"
+            />
+            <div class="portrait-caption">
+              <span class="mono-tag">Haveri, IN</span>
+              <span class="mono-tag accent">CS // BUILDER</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Infinite Marquee Banner -->
+    <section class="marquee-section" aria-label="Core focus areas">
+      <div class="marquee-track">
+        <div class="marquee-content">
+          <span>COMPUTER SCIENCE</span><span class="sep">✦</span>
+          <span>SMARTPRINT – PRINTEASE</span><span class="sep">✦</span>
+          <span>C &amp; C++ SYSTEMS</span><span class="sep">✦</span>
+          <span>PYTHON ENGINEERING</span><span class="sep">✦</span>
+          <span>SEMANTIC HTML5 &amp; CSS3</span><span class="sep">✦</span>
+          <span>UI/UX DESIGN</span><span class="sep">✦</span>
+        </div>
+        <div class="marquee-content" aria-hidden="true">
+          <span>COMPUTER SCIENCE</span><span class="sep">✦</span>
+          <span>SMARTPRINT – PRINTEASE</span><span class="sep">✦</span>
+          <span>C &amp; C++ SYSTEMS</span><span class="sep">✦</span>
+          <span>PYTHON ENGINEERING</span><span class="sep">✦</span>
+          <span>SEMANTIC HTML5 &amp; CSS3</span><span class="sep">✦</span>
+          <span>UI/UX DESIGN</span><span class="sep">✦</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Approach & Animated Stats -->
+    <section class="approach section">
+      <div class="container">
+        <div class="approach-header reveal">
+          <span class="section-eyebrow">// APPROACH</span>
+          <h2 class="display-heading">
+            I BUILD SOFTWARE THAT <span class="accent">ACTUALLY WORKS.</span>
+          </h2>
+          <p class="approach-text">
+            Grounded in fundamentals, shaped for real people. I focus on clarity, speed, and accessibility—turning paper-heavy workflows into fast, structured web systems.
+          </p>
+        </div>
+
+        <div class="stats-grid reveal">
+          <div class="stat-card">
+            <div class="stat-value">
+              <span class="counter" data-target="4" data-pad="true">00</span><span class="accent">+</span>
+            </div>
+            <div class="stat-label">Core Languages</div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-value">
+              <span class="counter" data-target="01" data-pad="true">00</span><span class="accent">+</span>
+            </div>
+            <div class="stat-label">Projects Built</div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-value">
+              <span class="counter" data-target="100" data-pad="false">0</span><span class="accent">%</span>
+            </div>
+            <div class="stat-label">Accessible &amp; Clean UI</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. About Me + Interactive Code Card -->
+    <section id="about" class="about section">
+      <div class="container">
+        <span class="section-eyebrow reveal">// ABOUT ME</span>
+        <h2 class="display-heading reveal">ENGINEERING WITH <span class="accent">INTENT.</span></h2>
+
+        <div class="about-grid">
+          <div class="about-info reveal">
+            <p class="about-bio">
+              I am Ranjita N Pattanashetti, a Computer Science student based in Haveri, Karnataka, with a strong interest in practical web development, systems programming, and clean interface design.
+            </p>
+
+            <ol class="pillar-list">
+              <li>
+                <span class="pillar-num">01</span>
+                <span class="pillar-text">COMPUTER SCIENCE FUNDAMENTALS</span>
+              </li>
+              <li>
+                <span class="pillar-num">02</span>
+                <span class="pillar-text">PRACTICAL WEB DEVELOPMENT (HTML5, CSS3, ES6+)</span>
+              </li>
+              <li>
+                <span class="pillar-num">03</span>
+                <span class="pillar-text">SYSTEMS PROGRAMMING (C, C++, PYTHON)</span>
+              </li>
+              <li>
+                <span class="pillar-num">04</span>
+                <span class="pillar-text">UI/UX &amp; ACCESSIBLE INTERFACES (WCAG AA)</span>
+              </li>
+              <li>
+                <span class="pillar-num">05</span>
+                <span class="pillar-text">UP COMEING SOON</span>
+              </li>
+            </ol>
+          </div>
+
+          <div class="code-card reveal">
+            <div class="code-header">
+              <div class="window-dots" aria-hidden="true">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <span class="code-filename">builder.js</span>
+              <button class="run-btn" id="runCodeBtn" type="button" aria-label="Run builder.js">
+                ▶ Run
+              </button>
+            </div>
+
+            <pre class="code-body"><code><span class="kw">const</span> <span class="var">builder</span> = {
+  <span class="prop">name</span>: <span class="str">"Ranjita N Pattanashetti"</span>,
+  <span class="prop">location</span>: <span class="str">"Haveri, India"</span>,
+  <span class="prop">focus</span>: [<span class="str">"Web Apps"</span>, <span class="str">"C/C++ &amp; Python"</span>, <span class="str">"UI/UX Craft"</span>],
+  <span class="prop">flagship</span>: <span class="str">"SmartPrint – PrintEase"</span>,
+  <span class="prop">openToWork</span>: <span class="bool">true</span>
+};</code></pre>
+
+            <div class="terminal-panel" id="terminalPanel" aria-live="polite">
+              <div class="terminal-bar">
+                <span>TERMINAL OUTPUT</span>
+                <button class="clear-btn" id="clearTerminalBtn" type="button">Clear</button>
+              </div>
+              <pre class="terminal-output" id="terminalOutput"><span class="muted">// Click "▶ Run" to execute builder.js</span></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Skills & Tools -->
+    <section id="skills" class="skills section">
+      <div class="container">
+        <span class="section-eyebrow reveal">// CAPABILITIES</span>
+        <h2 class="display-heading reveal">SKILLS &amp; <span class="accent">TOOLS.</span></h2>
+
+        <div class="skills-grid">
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title">PROGRAMMING &amp; SYSTEMS</h3>
+            <div class="pill-wrap">
+              <span class="skill-pill">C</span>
+              <span class="skill-pill">C++</span>
+              <span class="skill-pill">Python</span>
+              <!--<span class="skill-pill">Problem Solving &amp; DSA</span>-->
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title">WEB ENGINEERING</h3>
+            <div class="pill-wrap">
+              <span class="skill-pill">HTML5</span>
+              <span class="skill-pill">CSS3</span>
+              <span class="skill-pill">JavaScript (ES6+)</span>
+              <span class="skill-pill">Responsive Web</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title">UI/UX &amp; WORKFLOW</h3>
+            <div class="pill-wrap">
+              <span class="skill-pill">UI/UX Design</span>
+              <!--<span class="skill-pill">Wireframing</span> -->
+              <span class="skill-pill">Git &amp; GitHub</span>
+             <!-- <span class="skill-pill">Accessibility (WCAG AA)</span> -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Selected Work -->
+    <section id="work" class="work section">
+      <div class="container">
+        <div class="work-header reveal">
+          <div>
+            <span class="section-eyebrow">// SELECTED WORK</span>
+            <h2 class="display-heading">WORK THAT <span class="accent">SHIPS.</span></h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">ALL</button>
+            <button class="filter-btn" data-filter="web-dev" role="tab" aria-selected="false">WEB DEV</button> 
+            <!-- <button class="filter-btn" data-filter="systems-cli" role="tab" aria-selected="false">SYSTEMS &amp; CLI</button> -->
+            <!-- <button class="filter-btn" data-filter="ui-ux" role="tab" aria-selected="false">UI/UX DESIGN</button> -->
+          </div>
+        </div>
+
+        <div class="projects-list" id="projectsList">
+          <!-- Project 01 -->
+          <article class="project-card reveal" data-categories="web-dev ui-ux">
+            <div class="project-info">
+              <div class="project-top">
+                <span class="project-num">01</span>
+                <span class="project-cat">WEB DEV / UI/UX</span>
+              </div>
+              <h3 class="project-title">SMARTPRINT – PRINTEASE</h3>
+              <p class="project-desc">
+                College print order and admin platform connecting student PDF submissions directly with print-center queue operations, featuring real-time cost estimation and live status tracking.
+              </p>
+              <div class="project-tags">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JAVASCRIPT</span>
+                <span>PYTHON</span>
+                <span>UI/UX</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/pradeepshingri" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Live Demo ↗</a>
+                <a href="https://github.com/pradeepshingri" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Code &lt;/&gt;</a>
+              </div>
+            </div>
+
+            <div class="project-preview" aria-label="SmartPrint PrintEase UI preview">
+              <div class="mockup-window">
+                <div class="mockup-bar">
+                  <span class="m-dot"></span><span class="m-dot"></span><span class="m-dot"></span>
+                  <span class="m-title">printease.app / queue</span>
+                </div>
+                <div class="mockup-content">
+                  <div class="mock-row">
+                    <span class="mock-badge live">● QUEUE LIVE</span>
+                    <span class="mock-price">₹24.00 EST.</span>
+                  </div>
+                  <div class="mock-file">
+                    <strong>BCS401_Lab_Record.pdf</strong>
+                    <span>12 Pages · Duplex · B&amp;W</span>
+                  </div>
+                  <div class="mock-steps">
+                    <span class="step done">Uploaded</span>
+                    <span class="step active">Printing</span>
+                    <span class="step">Ready</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 02
+          <article class="project-card reveal" data-categories="systems-cli">
+            <div class="project-info">
+              <div class="project-top">
+                <span class="project-num">02</span>
+                <span class="project-cat">SYSTEMS &amp; CLI</span>
+              </div>
+              <h3 class="project-title">PYNOTE CLI</h3>
+              <p class="project-desc">
+                Offline Python terminal tool for indexing, organizing, and quickly searching study notes with instant keyword lookup and zero external database dependencies.
+              </p>
+              <div class="project-tags">
+                <span>PYTHON</span>
+                <span>CLI</span>
+                <span>AUTOMATION</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/pradeepshingri" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Live Demo ↗</a>
+                <a href="https://github.com/pradeepshingri" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Code &lt;/&gt;</a>
+              </div>
+            </div>
+
+            <div class="project-preview" aria-label="PyNote CLI terminal preview">
+              <div class="mockup-window terminal-mock">
+                <div class="mockup-bar">
+                  <span class="m-dot"></span><span class="m-dot"></span><span class="m-dot"></span>
+                  <span class="m-title">zsh — pynote</span>
+                </div>
+                <div class="mockup-content mono-mock">
+                  <p><span class="accent">$</span> pynote search "dijkstra"</p>
+                  <p class="muted">Indexed 42 notes in 0.014s</p>
+                  <p>[1] graphs/shortest_path.md (line 18)</p>
+                  <p>[2] dsa/exam_revision.md (line 64)</p>
+                </div>
+              </div>
+            </div>
+          </article> -->
+
+          <!-- Project 03 
+          <article class="project-card reveal" data-categories="systems-cli">
+            <div class="project-info">
+              <div class="project-top">
+                <span class="project-num">03</span>
+                <span class="project-cat">SYSTEMS &amp; CLI</span>
+              </div>
+              <h3 class="project-title">ALGORITHM RUNTIME BENCHMARKER</h3>
+              <p class="project-desc">
+                Utility for comparing algorithm efficiency and empirical time complexity across classic data structures and sorting routines on scalable input sizes.
+              </p>
+              <div class="project-tags">
+                <span>C++</span>
+                <span>PYTHON</span>
+                <span>DSA</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/pradeepshingri" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Live Demo ↗</a>
+                <a href="https://github.com/pradeepshingri" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Code &lt;/&gt;</a>
+              </div>
+            </div>
+
+            <div class="project-preview" aria-label="Algorithm Runtime Benchmarker chart preview">
+              <div class="mockup-window">
+                <div class="mockup-bar">
+                  <span class="m-dot"></span><span class="m-dot"></span><span class="m-dot"></span>
+                  <span class="m-title">benchmarker — N=100,000</span>
+                </div>
+                <div class="mockup-content bench-mock">
+                  <div class="bench-row">
+                    <span>QuickSort</span>
+                    <div class="bench-bar"><div style="width: 24%"></div></div>
+                    <span>11.2ms</span>
+                  </div>
+                  <div class="bench-row">
+                    <span>MergeSort</span>
+                    <div class="bench-bar"><div style="width: 38%"></div></div>
+                    <span>18.6ms</span>
+                  </div>
+                  <div class="bench-row">
+                    <span>HeapSort</span>
+                    <div class="bench-bar"><div style="width: 52%"></div></div>
+                    <span>25.1ms</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>-->
+
+    <!-- 7. Timeline ("THE JOURNEY") -->
+    <section id="timeline" class="timeline-section section">
+      <div class="container">
+        <span class="section-eyebrow reveal">// MILESTONES</span>
+        <h2 class="display-heading reveal">THE <span class="accent">JOURNEY.</span></h2>
+
+        <div class="timeline-layout">
+          <div class="timeline">
+            <div class="timeline-item reveal">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <span class="timeline-date">2023 – PRESENT</span>
+              <h3 class="timeline-title">COMPUTER SCIENCE STUDENT</h3>
+              <p class="timeline-desc">
+                Undergraduate coursework in C, C++, Python, DSA, Database Systems, and Web Development.
+              </p>
+            </div>
+
+            <div class="timeline-item reveal">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <span class="timeline-date">2024 – 2025</span>
+              <h3 class="timeline-title">FRONTEND CRAFT &amp; CLI TOOLING</h3>
+              <p class="timeline-desc">
+                Accessible dark/light token systems, responsive Grid layouts, and Python terminal utilities.
+              </p>
+            </div>
+
+            <div class="timeline-item reveal">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <span class="timeline-date">2025 – 2026</span>
+              <h3 class="timeline-title">LEAD DEVELOPER — SMARTPRINT (PRINTEASE)</h3>
+              <p class="timeline-desc">
+                Designed and engineered a college printing management platform for students and print admins.
+              </p>
+            </div>
+
+            <div class="timeline-item reveal">
+              <div class="timeline-dot active-dot" aria-hidden="true"></div>
+              <span class="timeline-date accent">NEXT</span>
+              <h3 class="timeline-title">SCALABLE WEB SYSTEMS &amp; CLEAN DIGITAL PRODUCTS</h3>
+              <p class="timeline-desc">
+                Shipping reliable software with strong systems fundamentals and human-centered interfaces.
+              </p>
+            </div>
+          </div>
+
+          <aside class="building-card reveal">
+            <div class="building-status">
+              <span class="status-dot" aria-hidden="true"></span>
+              CURRENTLY BUILDING
+            </div>
+            <div class="building-flow">
+              IDEAS <span class="accent">→</span> CODE <span class="accent">→</span> PRODUCTS
+            </div>
+            <p class="building-desc">
+              Refining SmartPrint – PrintEase, sharpening systems fundamentals in C++ &amp; Python, and exploring high-contrast, accessible web interfaces.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Contact Section -->
+    <section id="contact" class="contact section">
+      <div class="container contact-box reveal">
+        <span class="section-eyebrow">// GET IN TOUCH</span>
+        <h2 class="display-heading contact-heading">
+          LET'S BUILD <span class="accent">SOMETHING.</span>
+        </h2>
+        <p class="contact-sub">
+          Whether you have an internship opportunity, a web development project, or want to talk through SmartPrint – PrintEase, let's talk.
+        </p>
+
+        <div class="contact-actions">
+          <a href="mailto:ranjitapattanashetti961@gmail.com" class="btn btn-primary">EMAIL ME</a>
+          <button type="button" class="btn btn-secondary" id="copyEmailBtn">COPY EMAIL</button>
+        </div>
+
+        <div class="contact-links">
+          <a href="https://linkedin.com/in/ranjitapattanashetti" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a>
+          <a href="https://github.com/ranjitapattanashetti" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
+          <a href="mailto:ranjitapattanashetti961@gmail.com" class="accent-link">RANJITAPATTANASHETTI961@GMAIL.COM ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 RANJITA N PATTANASHETTI · HAVERI, INDIA</p>
+      <a href="#home" class="back-to-top">BACK TO TOP ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
